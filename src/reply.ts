@@ -54,7 +54,9 @@ export function createReply(reply: Reply, c: ClassNames) {
 
   profile.href = nickname.href = `/profile/${reply.user.id}`
   nickname.textContent = reply.user.nickname
-  profile.style.backgroundImage = `url("/uploads/${reply.user.profileImage.filename.substring(0, 2)}/${reply.user.profileImage.filename.substring(2, 4)}/${reply.user.profileImage.filename}.${reply.user.profileImage.imageType}"),url("/img/EmptyImage.svg")`
+  profile.style.backgroundImage = reply.user.profileImage
+                                ? `url("/uploads/${reply.user.profileImage.filename.substring(0, 2)}/${reply.user.profileImage.filename.substring(2, 4)}/${reply.user.profileImage.filename}.${reply.user.profileImage.imageType}"),url("/img/EmptyImage.svg")`
+                                : 'url("/img/DefaultCardUserThmb.svg"),url("/img/EmptyImage.svg")'
 
   const created = new Date(reply.created)
   date.textContent = `${created.getFullYear() % 100}.${(created.getMonth() + 1 + '').padStart(2, '0')}.${(created.getDate() + '').padStart(2, '0')} ・ ${(created.getHours() + '').padStart(2, '0')}:${(created.getMinutes() + '').padStart(2, '0')}`
