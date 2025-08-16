@@ -1,0 +1,33 @@
+{
+  "name": "comment-in-comment",
+  "private": true,
+  "description": "엔트리에서 댓글 안에 댓글을 작성할 수 있게 해줍니다.",
+  "homepage": "https://github.com/idiotf/comment_in_comment#readme",
+  "bugs": {
+    "url": "https://github.com/idiotf/comment_in_comment/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/idiotf/comment_in_comment.git"
+  },
+  "license": "ISC",
+  "author": "aqu3180",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "watch": "NODE_ENV=development webpack --watch",
+    "build": "webpack"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.32.0",
+    "css-loader": "^7.1.2",
+    "eslint": "^9.32.0",
+    "globals": "^16.3.0",
+    "mini-css-extract-plugin": "^2.9.2",
+    "ts-loader": "^9.5.2",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.39.0",
+    "webpack": "^5.99.9",
+    "webpack-cli": "^6.0.1"
+  }
+}

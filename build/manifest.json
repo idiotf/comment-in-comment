@@ -1,0 +1,24 @@
+{
+  "name": "Comment in Comment",
+  "description": "엔트리에서 댓글 안에 댓글을 작성할 수 있게 해줍니다.",
+  "version": "0.0.1",
+  "manifest_version": 3,
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "content_scripts": [{
+    "matches": ["https://playentry.org/*"],
+    "css": ["dist/style.css"],
+    "js": ["dist/index.js"],
+    "run_at": "document_end",
+    "world": "MAIN"
+  }],
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "{481a000b-875c-422b-ae2c-dd559978ca16}"
+    }
+  }
+}

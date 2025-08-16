@@ -1,0 +1,60 @@
+.css-1ju08xa {
+  display: inline-block;
+  overflow: hidden;
+  height: 30px;
+  padding: 0px 18px;
+  background-color: rgb(244, 244, 244);
+  border-radius: 10px;
+  font-size: 14px;
+  color: rgb(151, 151, 151);
+  line-height: 30px;
+  vertical-align: top;
+}
+
+.css-1ju08xa::before {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin: 8px 6px 0px 0px;
+  background: url('/img/IcoCaution.svg') 0% 0% / 14px no-repeat;
+  vertical-align: top;
+  content: '';
+}
+
+@media (max-width: 1199px) {
+  .css-1ju08xa {
+    height: 32px;
+    padding: 0px 12px;
+    font-size: 16px;
+    line-height: 32px;
+  }
+
+  .css-1ju08xa::before {
+    width: 16px;
+    height: 16px;
+    background-size: 16px;
+  }
+}
+
+@media (max-width: 767px) {
+  .css-1ju08xa {
+    display: block;
+    position: relative;
+    width: 66.197%;
+    height: inherit;
+    padding: 12px 19px 12px 38px;
+    font-size: 14px;
+    font-weight: normal;
+    line-height: 16px;
+  }
+
+  .css-1ju08xa::before {
+    position: absolute;
+    left: 18px;
+    top: 13px;
+    width: 14px;
+    height: 14px;
+    margin: 0px;
+    background-size: 14px;
+  }
+}
